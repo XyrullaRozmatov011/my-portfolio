@@ -1,0 +1,456 @@
+
+<!doctype html>
+<html lang="uz">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title></title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    .modal-backdrop.show {
+      background-color: #000;
+      opacity: 0.8 !important;
+    }
+
+    .card-img-top {
+      height: 220px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><i class="bi bi-code-slash fs-2"></i> Xayrulla — Frontend Dasturchi</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#projects">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Haqqimda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Aloqa</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 bg-primary bg-gradient text-white">
+    <div class="container text-center">
+      <h1 class="display-6 fw-bold mb-2">Salom — men Xayrulla</h1>
+
+      <p class="lead mb-3">Dasturchi · Bootstrap, HTML, CSS, JavaScript</p>
+      <a class="btn btn-light btn-lg" href="#projects">Loyihalarimni ko‘rish</a>
+    </div>
+  </header>
+
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-4 text-center">
+          <img src="barsa.jpg" alt="Xayrulla" class="rounded-circle img-fluid shadow-sm">
+        </div>
+        <div class="col-md-8">
+          <h3 class="fw-bold">Haqqimda</h3>
+          <p class="text-muted">Men tajribali frontend dasturchiman — responsive saytlar, interfeyslar va Bootstrap
+            asosida tezkor, toza kod yozishni yaxshi ko‘raman. Loyihalarga zamonaviy dizayn va mobilga mos yechimlar
+            yarataman.</p>
+          <div class="d-flex gap-2">
+            <a class="btn btn-primary btn-sm" href="#contact"><i class="bi bi-envelope-fill me-1"></i> Bog‘lanish</a>
+            <a class="btn btn-outline-primary btn-sm" href="#" download>yuklab olish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-5 bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="mb-0">Portfolio Loyihalarim</h2>
+        <div>
+          <span class="badge bg-secondary me-1">HTML</span>
+          <span class="badge bg-success me-1">Bootstrap</span>
+          <span class="badge bg-info text-dark">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?1" class="card-img-top" alt="My First Website">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+<div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?2" class="card-img-top" alt="Portfolio Design">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?3" class="card-img-top" alt="Shop Web">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?4" class="card-img-top" alt="Game Page">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal4">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?5" class="card-img-top" alt="Weather App">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?6" class="card-img-top" alt="News Portal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+<div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?7" class="card-img-top" alt="Dashboard UI">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal7">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?8" class="card-img-top" alt="Landing Page">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal8">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/800/450?9" class="card-img-top" alt="Branding">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">My Website</h5>
+              <p class="card-text text-muted">Bootstrap asosida yaratilgan web sahifa</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <small class="text-muted">HTML · CSS · Bootstrap</small>
+                <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#modal9">Batafsil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">My First Website</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?1" class="img-fluid mb-3" alt="">
+          <h6 class="fw-bold">Loyiha haqida</h6>
+          <p class="text-muted">Bu mening birinchi responsive saytim bo‘lib, unda HTML, CSS va Bootstrap ishlatilgan.
+            Sayt mobil va desktop uchun moslab ishlangan, tez yuklanadi va SEO uchun optimallashtirilgan.</p>
+
+          <div class="row">
+            <div class="col-md-6">
+              <p class="mb-1 fw-semibold">Texnologiyalar</p>
+              <ul>
+                <li>HTML5, CSS3</li>
+                <li>Bootstrap 5</li>
+                <li>Responsive dizayn</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="mb-1 fw-semibold">Xususiyatlar</p>
+              <ul>
+                <li>Tez yuklanish</li>
+                <li>Toza kod</li>
+                <li>SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Portfolio Design</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?2" class="img-fluid mb-3" alt="">
+          <p class="text-muted">Portfolio dizayni — Figma’dan eksport qilingan komponentlarni Bootstrap bilan qayta
+            ishlab chiqdim.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Shop Web</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?3" class="img-fluid mb-3" alt="">
+          <p class="text-muted">E-commerce UI va checkout protsessi, Bootstrap grid bilan tuzildi.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal4" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Game Page</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?4" class="img-fluid mb-3" alt="">
+          <p class="text-muted">O‘yin sahifasi: leaderboard, player cards va event sectionlar mavjud.+</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal5" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Weather App</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?5" class="img-fluid mb-3" alt="">
+          <p class="text-muted">API orqali real-time ob-havo ma’lumotlarini olib ko‘rsatadi.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="modal fade" id="modal6" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">News Portal</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?6" class="img-fluid mb-3" alt="">
+          <p class="text-muted">CMS va responsive dizayn bilan yangiliklar portali.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal7" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Dashboard UI</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?7" class="img-fluid mb-3" alt="">
+          <p class="text-muted">Admin panel, charts va task manager integratsiyasi.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal8" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Landing Page</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?8" class="img-fluid mb-3" alt="">
+          <p class="text-muted">Konversiya optimallashtirilgan landing sahifa.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal9" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Branding</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://picsum.photos/1200/500?9" class="img-fluid mb-3" alt="">
+          <p class="text-muted">Logotip, brend qo‘llanma va vizual identifikatsiya loyihasi.</p>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <a href="#" class="btn btn-outline-secondary">Saytni ko‘rish</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h3 class="mb-3">Bog‘lanish</h3>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Ism</label>
+              <input class="form-control" placeholder="Ismingizni kiriting">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input class="form-control" type="email" placeholder="Emailingiz">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Xabar</label>
+              <textarea class="form-control" rows="4" placeholder="Xabaringizni yozing"></textarea>
+            </div>
+            <button class="btn btn-primary">Yuborish</button>
+          </form>
+        </div>
+        <div class="col-md-6">
+          <h5>Manzil</h5>
+          <p class="text-muted">Xorazm, O‘zbekiston</p>
+          <h5>Kontakt</h5>
+          <p class="text-muted">📧 example@gmail.com · 📞 +998 91 427 98 07</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <p class="mb-1">© 2025 Xayrulla — Frontend Dasturchi</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a class="text-white" href="#"><i class="bi bi-github fs-4"></i></a>
+        <a class="text-white" href="#"><i class="bi bi-twitter fs-4"></i></a>
+        <a class="text-white" href="#"><i class="bi bi-facebook fs-4"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
